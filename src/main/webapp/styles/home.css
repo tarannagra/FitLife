@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Lucida Console";
+}
+
+body {
+    background-color: #F8F7FF;
+}
+
+.wrapper {
+    display: flex;
+    position: relative;
+}
+
+.wrapper .sidebar {
+    width: 200px;
+    height: 100%;
+    background: #4B4276;
+    padding: 30px 0px;
+    position: fixed;
+}
+
+.wrapper .sidebar h1 {
+    color: white;
+    text-align: center;
+    margin: 30px 0;
+}
+
+.wrapper .sidebar ul li {
+    padding: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.wrapper .sidebar ul li a {
+    color: #BDB8D7;
+    display: block;
+}
+
+.wrapper .sidebar ul li:hover {
+    background-color: #594F8D;
+}
+
+.wrapper .main-content {
+    padding: 20px;
+    width: 100%;
+    margin-left: 200px;
+}
+
+.wrapper .main-content .header {
+    padding: 30px;
+    background: white;
+    color: black;
+    font-size: 30px;
+    font-weight: bold;
+    border-bottom: 1px solid #E0E4E8;
+}
+
+/* card layout cointainer - top three stats */
+.wrapper .main-content .statistics {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 200px;
+    margin: 30px auto;
+}
+
+.wrapper .main-content .statistics .statistic-one .statistic-two .statistic-three {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 375px;
+    border: 2px solid black;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.wrapper .main-content .statistics .statistic-one {
+    background-color: #06CDEF;
+}
+
+.wrapper .main-content .statistics .statistic-two {
+    background-color: #95E214;
+}
+
+.wrapper .main-content .statistics .statistic-three {
+    background-color: #FDC700;
+}
+
+/* graph cointainer*/
+.wrapper .main-content .charts {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  min-height: 200px;
+  margin: 30px auto;
+}
+
+.wrapper .main-content .charts canvas {
+  width: 100%;
+  height: 300px;
+}

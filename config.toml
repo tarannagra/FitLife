@@ -1,0 +1,8 @@
+# FitLife config.toml
+author = "nagrat"
+version = 1.0
+
+[database]
+url = "jdbc:mariadb://localhost:3306/fitlife"
+username = "fitlife"
+password = "fitlifeAdm!n"

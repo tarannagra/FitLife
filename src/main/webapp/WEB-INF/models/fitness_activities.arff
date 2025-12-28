@@ -1,0 +1,209 @@
+@RELATION fitness_activities
+
+@ATTRIBUTE duration_mins NUMERIC
+@ATTRIBUTE distance_km NUMERIC
+@ATTRIBUTE calories_burned NUMERIC
+@ATTRIBUTE notes STRING
+@ATTRIBUTE activity {Running,Cycling,Walking,GymWorkout}
+
+@DATA
+49,22.76,555,'Endurance ride',Cycling
+68,3.17,321,'Coastal path',Walking
+25,6.45,322,'Evening jog',Running
+44,6.82,570,'Park run',Running
+56,0.14,426,'Circuit training',GymWorkout
+35,6.54,400,'Long slow distance',Running
+63,4.0,304,'Lunchtime stroll',Walking
+78,23.85,771,'Commuter ride',Cycling
+82,13.86,758,'Recovery spin',Cycling
+55,4.54,565,'Turbo trainer',Cycling
+79,2.15,371,'Nature trail',Walking
+20,14.45,229,'Commuter ride',Cycling
+74,1.15,370,'Dog walk',Walking
+33,27.04,381,'Commuter ride',Cycling
+76,0.04,523,'HIIT session',GymWorkout
+67,0.27,555,'Machines + free weights',GymWorkout
+42,3.82,531,'Outdoor jog',Running
+70,3.0,659,'Turbo trainer',Cycling
+31,0.0,241,'Core & mobility',GymWorkout
+27,4.31,345,'Outdoor jog',Running
+47,0.03,343,'Core & mobility',GymWorkout
+22,2.86,108,'Coastal path',Walking
+56,3.83,265,'Dog walk',Walking
+59,19.67,538,'Evening loop',Cycling
+54,0.0,395,'Strength training',GymWorkout
+47,0.09,344,'Core & mobility',GymWorkout
+52,5.31,221,'Nature trail',Walking
+27,0.18,211,'Leg day',GymWorkout
+47,3.76,225,'Treadmill walk',Walking
+51,0.0,402,'Full body',GymWorkout
+40,19.19,439,'Endurance ride',Cycling
+34,3.73,176,'Evening walk',Walking
+68,0.17,507,'Circuit training',GymWorkout
+46,14.59,515,'Commuter ride',Cycling
+52,3.3,282,'Dog walk',Walking
+67,14.42,639,'Road cycling',Cycling
+52,5.89,243,'Lunchtime stroll',Walking
+47,0.0,347,'Full body',GymWorkout
+22,15.88,226,'Hilly route',Cycling
+23,4.5,137,'Coastal path',Walking
+39,5.05,217,'Dog walk',Walking
+56,5.39,293,'Treadmill walk',Walking
+63,15.2,580,'Recovery spin',Cycling
+66,4.69,243,'Nature trail',Walking
+35,8.91,435,'Tempo run',Running
+35,2.81,442,'Tempo run',Running
+31,6.16,408,'Tempo run',Running
+52,0.08,390,'HIIT session',GymWorkout
+27,3.78,301,'Park run',Running
+36,0.31,285,'Leg day',GymWorkout
+37,5.67,425,'Tempo run',Running
+37,6.0,493,'Park run',Running
+81,4.7,390,'Park walk',Walking
+48,20.52,459,'Hilly route',Cycling
+22,5.74,95,'Evening walk',Walking
+54,6.84,688,'Long slow distance',Running
+35,5.66,457,'Park run',Running
+48,4.64,218,'Evening walk',Walking
+71,6.26,363,'Coastal path',Walking
+37,13.19,433,'Endurance ride',Cycling
+39,19.09,394,'Hilly route',Cycling
+68,16.3,705,'Turbo trainer',Cycling
+29,5.56,88,'Lunchtime stroll',Walking
+29,4.42,153,'Dog walk',Walking
+23,7.73,324,'Intervals',Running
+51,0.17,415,'Machines + free weights',GymWorkout
+50,0.21,391,'Core & mobility',GymWorkout
+52,14.0,516,'Commuter ride',Cycling
+52,0.12,375,'Machines + free weights',GymWorkout
+20,3.04,85,'Treadmill walk',Walking
+65,14.38,637,'Group ride',Cycling
+50,4.56,254,'Dog walk',Walking
+21,19.44,244,'Endurance ride',Cycling
+30,3.9,384,'Long slow distance',Running
+32,4.47,147,'Park walk',Walking
+55,4.01,279,'Park walk',Walking
+37,16.94,407,'Evening loop',Cycling
+38,6.25,472,'Treadmill session',Running
+25,7.14,308,'Intervals',Running
+49,2.59,638,'Long slow distance',Running
+52,0.08,384,'HIIT session',GymWorkout
+64,0.13,418,'Machines + free weights',GymWorkout
+23,0.14,157,'Machines + free weights',GymWorkout
+49,0.0,388,'Strength training',GymWorkout
+45,20.58,417,'Commuter ride',Cycling
+50,27.08,494,'Turbo trainer',Cycling
+27,5.37,377,'Tempo run',Running
+61,4.51,312,'Treadmill walk',Walking
+37,3.8,445,'Intervals',Running
+52,16.27,559,'Commuter ride',Cycling
+55,0.0,453,'Leg day',GymWorkout
+60,17.4,589,'Endurance ride',Cycling
+26,3.49,330,'Treadmill session',Running
+57,10.43,537,'Hilly route',Cycling
+37,0.0,285,'Leg day',GymWorkout
+44,0.23,344,'Upper body',GymWorkout
+45,22.81,542,'Endurance ride',Cycling
+41,0.0,292,'HIIT session',GymWorkout
+53,6.21,291,'Park walk',Walking
+20,4.56,271,'Park run',Running
+63,3.49,328,'Coastal path',Walking
+64,13.63,601,'Hilly route',Cycling
+28,5.44,164,'Errands on foot',Walking
+36,0.01,252,'Circuit training',GymWorkout
+30,6.26,408,'Outdoor jog',Running
+45,8.08,568,'Intervals',Running
+28,7.19,368,'Treadmill session',Running
+113,5.88,1037,'Group ride',Cycling
+70,20.59,736,'Turbo trainer',Cycling
+57,0.54,403,'Machines + free weights',GymWorkout
+76,4.39,366,'Nature trail',Walking
+76,17.85,780,'Recovery spin',Cycling
+21,20.74,243,'Group ride',Cycling
+51,0.11,366,'Full body',GymWorkout
+17,4.8,231,'Morning run',Running
+42,0.14,305,'Full body',GymWorkout
+29,9.13,396,'Intervals',Running
+72,0.09,549,'Machines + free weights',GymWorkout
+72,4.65,602,'Endurance ride',Cycling
+45,3.9,539,'Park run',Running
+28,32.09,290,'Evening loop',Cycling
+54,2.87,587,'Long slow distance',Running
+36,3.97,458,'Tempo run',Running
+31,0.34,234,'Upper body',GymWorkout
+64,2.58,311,'Errands on foot',Walking
+32,14.95,346,'Group ride',Cycling
+46,2.38,582,'Intervals',Running
+36,4.32,232,'Evening walk',Walking
+45,3.41,226,'Evening walk',Walking
+41,0.25,311,'Upper body',GymWorkout
+25,4.32,311,'Morning run',Running
+24,5.52,309,'Treadmill session',Running
+34,2.16,431,'Park run',Running
+48,3.53,194,'Dog walk',Walking
+48,3.36,217,'Park walk',Walking
+22,3.34,324,'Tempo run',Running
+66,0.27,508,'Machines + free weights',GymWorkout
+57,3.09,245,'Dog walk',Walking
+39,0.0,248,'Machines + free weights',GymWorkout
+29,23.3,339,'Hilly route',Cycling
+43,8.35,569,'Morning run',Running
+22,4.1,98,'Nature trail',Walking
+32,6.81,456,'Treadmill session',Running
+36,4.21,173,'Coastal path',Walking
+45,0.35,311,'Core & mobility',GymWorkout
+67,0.0,472,'HIIT session',GymWorkout
+41,5.54,163,'Evening walk',Walking
+45,0.25,342,'Core & mobility',GymWorkout
+43,3.6,188,'Nature trail',Walking
+20,0.0,123,'Circuit training',GymWorkout
+38,0.28,225,'Full body',GymWorkout
+46,17.74,472,'Road cycling',Cycling
+33,4.45,404,'Treadmill session',Running
+55,3.34,715,'Evening jog',Running
+50,0.0,371,'Strength training',GymWorkout
+72,17.84,695,'Group ride',Cycling
+71,0.0,514,'Leg day',GymWorkout
+78,20.22,843,'Evening loop',Cycling
+69,4.02,323,'Errands on foot',Walking
+59,5.16,298,'Lunchtime stroll',Walking
+29,3.22,341,'Tempo run',Running
+60,22.32,649,'Road cycling',Cycling
+28,0.22,194,'HIIT session',GymWorkout
+61,18.09,662,'Road cycling',Cycling
+49,1.38,171,'Nature trail',Walking
+40,6.53,532,'Park run',Running
+41,8.04,516,'Treadmill session',Running
+24,0.11,170,'Circuit training',GymWorkout
+38,8.14,509,'Intervals',Running
+44,4.47,194,'Lunchtime stroll',Walking
+38,0.0,296,'Machines + free weights',GymWorkout
+62,17.99,552,'Commuter ride',Cycling
+20,17.55,265,'Evening loop',Cycling
+52,3.44,662,'Morning run',Running
+18,7.62,268,'Evening jog',Running
+28,3.99,344,'Morning run',Running
+56,22.32,559,'Commuter ride',Cycling
+84,21.36,810,'Evening loop',Cycling
+42,2.32,505,'Outdoor jog',Running
+54,0.0,408,'Full body',GymWorkout
+35,5.62,146,'Park walk',Walking
+47,2.58,239,'Nature trail',Walking
+41,0.34,309,'HIIT session',GymWorkout
+87,14.52,848,'Evening loop',Cycling
+60,0.11,483,'Leg day',GymWorkout
+24,4.61,123,'Dog walk',Walking
+52,7.54,667,'Treadmill session',Running
+15,4.91,62,'Coastal path',Walking
+63,17.42,549,'Turbo trainer',Cycling
+62,21.39,602,'Hilly route',Cycling
+20,7.05,216,'Tempo run',Running
+68,2.03,256,'Lunchtime stroll',Walking
+29,0.13,163,'HIIT session',GymWorkout
+62,8.4,589,'Commuter ride',Cycling
+36,5.15,185,'Evening walk',Walking
+39,0.0,305,'Core & mobility',GymWorkout
+87,20.59,839,'Endurance ride',Cycling
+38,6.83,492,'Long slow distance',Running
+67,0.32,450,'Circuit training',GymWorkout
+49,0.08,306,'Full body',GymWorkout

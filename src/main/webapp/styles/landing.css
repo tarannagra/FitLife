@@ -1,0 +1,12 @@
+body {
+    font-family: system-ui, sans-serif;
+    margin: 2rem;
+}
+
+.nav {
+    margin: 1rem 0;
+}
+
+.nav a, .nav form button {
+    margin-right: 0.5rem;
+}
